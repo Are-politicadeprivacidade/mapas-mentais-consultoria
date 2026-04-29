@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "root",
+      "type": "text",
+      "text": "# Consultoria de Imagem\nProcesso Completo de Atendimento",
+      "x": 0,
+      "y": 0,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "pre",
+      "type": "text",
+      "text": "## Pré-Atendimento\n- Proposta Comercial\n- Contrato\n- Presencial ou Online",
+      "x": -700,
+      "y": -300,
+      "width": 220,
+      "height": 120,
+      "color": "1"
+    },
+    {
+      "id": "diag",
+      "type": "text",
+      "text": "## Diagnóstico\n**Sessão 1 — Objetivos**\n- Inspiracionais (essência)\n- Funcionais (cotidiano)\n- Canvas Análise de Imagem\n- Técnicas de entrevista\n\n💰 R$ 570",
+      "x": -350,
+      "y": -380,
+      "width": 240,
+      "height": 180,
+      "color": "3"
+    },
+    {
+      "id": "analise",
+      "type": "text",
+      "text": "## Análise Técnica\n**Sessão 2** — Estilo\n- Base · Complementar · Ocasional\n- Roda de Estilo · Painéis\n\n**Sessão 3** — Coloração\n- Cores de Essência\n- Teste Revelador\n- Cartela Personalizada\n\n**Sessão 4** — Morfologia\n- Técnica do Espelho\n- Arquitetura Corporal\n- Baralho de Estilo\n\n💰 R$ 570 + R$ 950 + R$ 950",
+      "x": 150,
+      "y": -420,
+      "width": 260,
+      "height": 280,
+      "color": "4"
+    },
+    {
+      "id": "sintese",
+      "type": "text",
+      "text": "## Síntese Visual\n**Sessão 5** — Canvas Identidade\n- Pessoal / Profissional / Social\n- Cores, Formas, Tecidos...\n\n**Sessão 6** — Guia de Imagem\n- 20h de produção\n- Apresentação + Revisão\n\n💰 R$ 380 + R$ 4.560",
+      "x": 550,
+      "y": -300,
+      "width": 240,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "aplicacao",
+      "type": "text",
+      "text": "## Aplicação Prática\n**Sessão 7** — Guarda-Roupa\n- Fica / Sai\n\n**Sessão 8** — Personal Shopping\n- Lista + Acompanhamento\n\n**Sessão 9** — Montagem de Looks\n- Até 30 looks\n- Registro fotográfico\n\n💰 R$ 760 + R$ 760 + R$ 2.280",
+      "x": 550,
+      "y": 100,
+      "width": 240,
+      "height": 240,
+      "color": "2"
+    },
+    {
+      "id": "pos",
+      "type": "text",
+      "text": "## Pós-Consultoria\n- Suporte 30 dias\n- Café de Feedback\n- Acompanhamento trimestral/semestral\n- Compras sazonais · Malas planejadas",
+      "x": 150,
+      "y": 280,
+      "width": 260,
+      "height": 160,
+      "color": "1"
+    },
+    {
+      "id": "total",
+      "type": "text",
+      "text": "## Investimento Total\n| Etapa | Valor |\n|---|---|\n| Consultoria (S1–S6) | R$ 7.980 |\n| Práticas (S7–S9) | R$ 3.790 |\n| **Total** | **R$ 11.770** |\n12x R$ 980,85",
+      "x": -350,
+      "y": 280,
+      "width": 260,
+      "height": 160,
+      "color": "6"
+    }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "root", "toNode": "pre", "label": "1º passo" },
+    { "id": "e2", "fromNode": "pre", "toNode": "diag", "label": "inicia" },
+    { "id": "e3", "fromNode": "diag", "toNode": "analise", "label": "objetivos guiam" },
+    { "id": "e4", "fromNode": "analise", "toNode": "sintese", "label": "alimenta" },
+    { "id": "e5", "fromNode": "sintese", "toNode": "aplicacao", "label": "guia de referência" },
+    { "id": "e6", "fromNode": "aplicacao", "toNode": "pos", "label": "encerra ciclo" },
+    { "id": "e7", "fromNode": "diag", "toNode": "sintese", "label": "objetivos → guia", "color": "#c97c3a" },
+    { "id": "e8", "fromNode": "sintese", "toNode": "pos", "label": "revisita objetivos", "color": "#c97c3a" },
+    { "id": "e9", "fromNode": "root", "toNode": "total", "label": "investimento" }
+  ]
+}

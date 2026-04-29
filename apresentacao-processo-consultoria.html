@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consultoria de Imagem — Are Valadao</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
+    :root {
+      --creme:     #fdf8f2;
+      --bege:      #f5ece0;
+      --bege2:     #ede0cf;
+      --dourado:   #c9954a;
+      --dourado2:  #a87535;
+      --terracota: #8b4a35;
+      --marrom:    #3d2217;
+      --cinza:     #7a6a5e;
+      --branco:    #ffffff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background: var(--creme);
+      color: var(--marrom);
+      overflow-x: hidden;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--marrom);
+      color: var(--creme);
+      text-align: center;
+      padding: 80px 24px 60px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 120%, rgba(201,149,74,0.25) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-tag {
+      font-family: 'Jost', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--dourado);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(36px, 6vw, 64px);
+      font-weight: 300;
+      line-height: 1.15;
+      color: var(--creme);
+      margin-bottom: 16px;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--dourado);
+    }
+
+    .hero p {
+      font-size: 16px;
+      font-weight: 300;
+      color: rgba(253,248,242,0.75);
+      max-width: 520px;
+      margin: 0 auto 40px;
+      line-height: 1.7;
+    }
+
+    .hero-line {
+      width: 60px;
+      height: 1px;
+      background: var(--dourado);
+      margin: 0 auto;
+    }
+
+    /* ── INTRO ── */
+    .intro {
+      background: var(--bege);
+      text-align: center;
+      padding: 64px 24px;
+      border-bottom: 1px solid var(--bege2);
+    }
+
+    .intro h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(24px, 4vw, 38px);
+      font-weight: 400;
+      color: var(--terracota);
+      margin-bottom: 16px;
+    }
+
+    .intro p {
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--cinza);
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    /* ── FASES ── */
+    .fases {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .fase-header {
+      width: 100%;
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .fase-header h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 400;
+      color: var(--marrom);
+    }
+
+    .fase-header p {
+      font-size: 14px;
+      color: var(--cinza);
+      margin-top: 8px;
+    }
+
+    /* ── BLOCO DE FASE ── */
+    .fase-bloco {
+      width: 100%;
+      display: flex;
+      align-items: stretch;
+      margin-bottom: 2px;
+      border-radius: 0;
+    }
+
+    .fase-bloco:first-of-type { border-radius: 12px 12px 0 0; overflow: hidden; }
+    .fase-bloco:last-of-type  { border-radius: 0 0 12px 12px; overflow: hidden; margin-bottom: 0; }
+
+    .fase-numero {
+      width: 80px;
+      min-width: 80px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px;
+      font-weight: 300;
+      color: var(--branco);
+      padding: 28px 0;
+      position: relative;
+    }
+
+    .fase-numero span {
+      font-size: 10px;
+      font-family: 'Jost', sans-serif;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.6);
+      margin-top: 4px;
+    }
+
+    .fase-conteudo {
+      flex: 1;
+      padding: 28px 32px;
+      background: var(--branco);
+      border-left: none;
+    }
+
+    .fase-titulo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--marrom);
+      margin-bottom: 6px;
+    }
+
+    .fase-subtitulo {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--dourado);
+      margin-bottom: 14px;
+    }
+
+    .fase-desc {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--cinza);
+      line-height: 1.75;
+      margin-bottom: 16px;
+    }
+
+    .fase-itens {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .fase-item {
+      font-size: 12px;
+      font-weight: 400;
+      padding: 5px 12px;
+      border-radius: 20px;
+      background: var(--bege);
+      color: var(--marrom);
+      border: 1px solid var(--bege2);
+    }
+
+    /* Cores das fases */
+    .fase-pre    .fase-numero { background: #7a6a5e; }
+    .fase-diag   .fase-numero { background: #8b6b4a; }
+    .fase-estilo .fase-numero { background: #7a4f3a; }
+    .fase-color  .fase-numero { background: #9b5e3a; }
+    .fase-morfo  .fase-numero { background: #8b4a35; }
+    .fase-canvas .fase-numero { background: #c9954a; }
+    .fase-guia   .fase-numero { background: #a87535; }
+    .fase-gr     .fase-numero { background: #6b8a4a; }
+    .fase-shop   .fase-numero { background: #4a7a6a; }
+    .fase-looks  .fase-numero { background: #5a6a8a; }
+    .fase-pos    .fase-numero { background: #3d2217; }
+
+    /* ── SETAS ENTRE FASES ── */
+    .seta-fase {
+      width: 100%;
+      text-align: center;
+      padding: 4px 0;
+      color: var(--bege2);
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    /* ── INVESTIMENTO ── */
+    .investimento {
+      background: var(--marrom);
+      color: var(--creme);
+      padding: 64px 24px;
+      text-align: center;
+    }
+
+    .investimento h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 300;
+      color: var(--creme);
+      margin-bottom: 8px;
+    }
+
+    .investimento p {
+      font-size: 14px;
+      color: rgba(253,248,242,0.6);
+      margin-bottom: 48px;
+    }
+
+    .inv-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      max-width: 900px;
+      margin: 0 auto 48px;
+    }
+
+    .inv-card {
+      flex: 1 1 220px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(201,149,74,0.3);
+      border-radius: 12px;
+      padding: 28px 20px;
+    }
+
+    .inv-card .label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--dourado);
+      margin-bottom: 12px;
+    }
+
+    .inv-card .valor {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      font-weight: 400;
+      color: var(--creme);
+      line-height: 1;
+    }
+
+    .inv-card .detalhe {
+      font-size: 12px;
+      color: rgba(253,248,242,0.5);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    .inv-total {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(32px, 5vw, 56px);
+      font-weight: 300;
+      color: var(--dourado);
+      margin-bottom: 8px;
+    }
+
+    .inv-parcelamento {
+      font-size: 15px;
+      color: rgba(253,248,242,0.6);
+    }
+
+    /* ── PÓS ── */
+    .pos {
+      background: var(--bege);
+      padding: 64px 24px;
+      text-align: center;
+    }
+
+    .pos h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 400;
+      color: var(--terracota);
+      margin-bottom: 40px;
+    }
+
+    .pos-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .pos-item {
+      flex: 1 1 200px;
+      background: var(--branco);
+      border-radius: 12px;
+      padding: 28px 20px;
+      border-top: 3px solid var(--dourado);
+    }
+
+    .pos-item .icone {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .pos-item h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--marrom);
+      margin-bottom: 8px;
+    }
+
+    .pos-item p {
+      font-size: 13px;
+      color: var(--cinza);
+      line-height: 1.65;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--marrom);
+      color: rgba(253,248,242,0.4);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    footer strong {
+      color: var(--dourado);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .fase-numero { width: 60px; min-width: 60px; font-size: 32px; }
+      .fase-conteudo { padding: 20px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-tag">Are Valadao · Consultoria de Imagem</p>
+  <h1>Uma nova imagem<br>começa com um <em>processo</em></h1>
+  <p>Do diagnóstico ao guarda-roupa renovado — cada etapa construída para revelar quem você já é.</p>
+  <div class="hero-line"></div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+  <h2>Como funciona a consultoria</h2>
+  <p>São 9 sessões organizadas em 5 fases — cada uma com objetivo claro, materiais próprios e técnicas que respeitam o seu ritmo. Você não recebe receita. Você descobre o seu estilo.</p>
+</section>
+
+<!-- SESSÕES -->
+<section>
+  <div class="fases">
+    <div class="fase-header">
+      <h2>As 9 Sessões</h2>
+      <p>Do primeiro encontro à entrega do seu Guia de Imagem e renovação do guarda-roupa</p>
+    </div>
+
+    <!-- PRÉ -->
+    <div class="fase-bloco fase-pre" style="border-radius:12px 12px 0 0; overflow:hidden;">
+      <div class="fase-numero">◯ <span>Início</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Antes de começar</div>
+        <div class="fase-titulo">Pré-Atendimento</div>
+        <div class="fase-desc">Apresentação do processo, assinatura do contrato e definição do formato — presencial ou online. Aqui você entende o que vai acontecer e como vai se sentir em cada etapa.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Proposta comercial</span>
+          <span class="fase-item">Contrato</span>
+          <span class="fase-item">Presencial ou online</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seta-fase">↓</div>
+
+    <!-- SESSÃO 1 -->
+    <div class="fase-bloco fase-diag">
+      <div class="fase-numero">1 <span>Sessão</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Diagnóstico — 1h · R$ 570</div>
+        <div class="fase-titulo">Objetivos de Imagem</div>
+        <div class="fase-desc">Entendemos quem você é, o que você quer comunicar e o que o mundo precisa ver. A entrevista é conduzida com escuta profunda — sem julgamentos, sem receitas prontas.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Objetivos inspiracionais</span>
+          <span class="fase-item">Objetivos funcionais</span>
+          <span class="fase-item">Canvas Análise de Imagem</span>
+          <span class="fase-item">Autoimagem</span>
+          <span class="fase-item">Imagem de essência</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seta-fase">↓</div>
+
+    <!-- SESSÃO 2 -->
+    <div class="fase-bloco fase-estilo">
+      <div class="fase-numero">2 <span>Sessão</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Análise — 3h · R$ 950</div>
+        <div class="fase-titulo">Personalidades de Estilo</div>
+        <div class="fase-desc">Investigamos seu estilo de base, complementar e ocasional. Usamos painéis visuais e a Roda de Estilo para separar o que é essência do que é vivência — e construir a estratégia certa para você.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Estilo base</span>
+          <span class="fase-item">Estilo complementar</span>
+          <span class="fase-item">Estilo ocasional</span>
+          <span class="fase-item">Painéis de estilo</span>
+          <span class="fase-item">Roda de Estilo</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seta-fase">↓</div>
+
+    <!-- SESSÃO 3 -->
+    <div class="fase-bloco fase-color">
+      <div class="fase-numero">3 <span>Sessão</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Análise — 3h · R$ 950</div>
+        <div class="fase-titulo">Coloração Pessoal</div>
+        <div class="fase-desc">Revelamos as cores que têm harmonia com a sua pele, olhos e cabelo — e as cores que falam da sua essência. O resultado é uma cartela personalizada que guia todas as suas escolhas.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Cores de essência</span>
+          <span class="fase-item">Teste revelador</span>
+          <span class="fase-item">Método sazonal expandido</span>
+          <span class="fase-item">Cartela personalizada</span>
+          <span class="fase-item">Harmonias cromáticas</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seta-fase">↓</div>
+
+    <!-- SESSÃO 4 -->
+    <div class="fase-bloco fase-morfo">
+      <div class="fase-numero">4 <span>Sessão</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Análise — 2h · R$ 570</div>
+        <div class="fase-titulo">Morfologia Corporal</div>
+        <div class="fase-desc">Com a técnica do espelho e da arquitetura corporal, promovemos consciência e autoconhecimento do seu corpo — sem julgamentos, com cuidado. Identificamos seu biótipo e as melhores proporções para você.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Técnica do espelho</span>
+          <span class="fase-item">Arquitetura corporal</span>
+          <span class="fase-item">Biótipo e silhueta</span>
+          <span class="fase-item">Baralho de estilo</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seta-fase">↓</div>
+
+    <!-- SESSÃO 5 -->
+    <div class="fase-bloco fase-canvas">
+      <div class="fase-numero">5 <span>Sessão</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Síntese — 1h · R$ 380</div>
+        <div class="fase-titulo">Canvas de Identidade Visual</div>
+        <div class="fase-desc">Validamos juntas os elementos de design que vão compor o seu guia — cores, formas, tecidos, linhas, acessórios e estampas para cada contexto da sua vida.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Vida pessoal</span>
+          <span class="fase-item">Vida profissional</span>
+          <span class="fase-item">Vida social</span>
+          <span class="fase-item">Cores · Formas · Tecidos</span>
+          <span class="fase-item">Linhas · Acessórios · Estampas</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seta-fase">↓</div>
+
+    <!-- SESSÃO 6 -->
+    <div class="fase-bloco fase-guia">
+      <div class="fase-numero">6 <span>Sessão</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Síntese — 24h produção · R$ 4.560</div>
+        <div class="fase-titulo">Guia de Imagem</div>
+        <div class="fase-desc">O documento que reúne tudo. Produzido em 5 dias úteis, apresentado e revisado com você — é o seu manual de estilo personalizado, que guia cada escolha no guarda-roupa, nas compras e nos looks.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Documento completo e visual</span>
+          <span class="fase-item">Apresentação ao vivo</span>
+          <span class="fase-item">Revisão incluída</span>
+          <span class="fase-item">Referência para sempre</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seta-fase">↓</div>
+
+    <!-- SESSÃO 7 -->
+    <div class="fase-bloco fase-gr">
+      <div class="fase-numero">7 <span>Sessão</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Prática — 3h · R$ 760</div>
+        <div class="fase-titulo">Reestruturação do Guarda-Roupa</div>
+        <div class="fase-desc">Com o guia em mãos, passamos pelo seu guarda-roupa peça por peça — o que fica, o que sai e o que precisa entrar. Sem julgamento, com estratégia.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Peças que ficam</span>
+          <span class="fase-item">Peças que saem</span>
+          <span class="fase-item">Clareza total do acervo</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seta-fase">↓</div>
+
+    <!-- SESSÃO 8 -->
+    <div class="fase-bloco fase-shop">
+      <div class="fase-numero">8 <span>Sessão</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Prática — 3h · R$ 760</div>
+        <div class="fase-titulo">Personal Shopping</div>
+        <div class="fase-desc">Acompanhamento nas compras com lista definida, olhar treinado e parcerias com lojas. Você gasta menos e acerta mais — porque cada item foi escolhido para o seu estilo real.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Lista de compras</span>
+          <span class="fase-item">Acompanhamento em lojas</span>
+          <span class="fase-item">Até 10 itens por sessão</span>
+          <span class="fase-item">Parcerias com lojas</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seta-fase">↓</div>
+
+    <!-- SESSÃO 9 -->
+    <div class="fase-bloco fase-looks" style="border-radius:0 0 12px 12px; overflow:hidden;">
+      <div class="fase-numero">9 <span>Sessão</span></div>
+      <div class="fase-conteudo">
+        <div class="fase-subtitulo">Prática — 4h · R$ 2.280</div>
+        <div class="fase-titulo">Montagem de Looks</div>
+        <div class="fase-desc">A etapa mais transformadora. Montamos seus looks — até 30 combinações para o dia a dia — e registramos cada um para que você nunca esqueça como se produzir. Você participa de cada escolha.</div>
+        <div class="fase-itens">
+          <span class="fase-item">Até 30 looks</span>
+          <span class="fase-item">Registro fotográfico</span>
+          <span class="fase-item">Você participa do processo</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INVESTIMENTO -->
+<section class="investimento">
+  <h2>Investimento</h2>
+  <p>Consultoria completa — do diagnóstico ao look finalizado</p>
+
+  <div class="inv-cards">
+    <div class="inv-card">
+      <div class="label">Consultoria</div>
+      <div class="valor">R$ 7.980</div>
+      <div class="detalhe">Sessões 1 a 6<br>Diagnóstico + Análise + Guia de Imagem</div>
+    </div>
+    <div class="inv-card">
+      <div class="label">Etapas Práticas</div>
+      <div class="valor">R$ 3.790</div>
+      <div class="detalhe">Sessões 7 a 9<br>Guarda-roupa + Compras + Looks</div>
+    </div>
+  </div>
+
+  <div class="inv-total">R$ 11.770</div>
+  <div class="inv-parcelamento">ou 12x de R$ 980,85</div>
+</section>
+
+<!-- PÓS-CONSULTORIA -->
+<section class="pos">
+  <h2>Depois da consultoria</h2>
+  <div class="pos-grid">
+    <div class="pos-item">
+      <div class="icone">🤝</div>
+      <h3>Suporte 30 dias</h3>
+      <p>Tire dúvidas, valide escolhas e se adapte à nova identidade com segurança e acompanhamento.</p>
+    </div>
+    <div class="pos-item">
+      <div class="icone">☕</div>
+      <h3>Café de Feedback</h3>
+      <p>Um encontro para ouvir como foi a experiência e planejar os próximos passos juntas.</p>
+    </div>
+    <div class="pos-item">
+      <div class="icone">🔄</div>
+      <h3>Acompanhamento Contínuo</h3>
+      <p>Trimestral ou semestral — para atualizar looks, planejar compras sazonais e malas de viagem.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <strong>Are Valadao Consultoria de Imagem</strong> &nbsp;·&nbsp; @arevaladao
+</footer>
+
+</body>
+</html>
